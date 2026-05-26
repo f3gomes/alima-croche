@@ -5,34 +5,77 @@ export default function About() {
         <div className="flex flex-col lg:flex-row items-center gap-16">
           <div className="lg:w-1/2 relative">
             <div className="absolute -inset-4 bg-surface rounded-3xl -z-10 rotate-3"></div>
-            <img 
-              src="https://images.unsplash.com/photo-1594916892305-649df2ec09c7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" 
-              alt="Mãos trabalhando no crochê" 
-              className="rounded-2xl shadow-xl w-full object-cover aspect-[4/5]"
+            <img
+              src="/src/assets/Foto_da_Artesa.jpg"
+              alt="Mãos trabalhando no crochê"
+              className="rounded-2xl shadow-xl w-full object-cover h-280"
             />
             <div className="absolute -bottom-8 -right-8 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
               <p className="font-serif text-3xl text-primary font-bold">100%</p>
               <p className="text-text-light font-medium">Feito à Mão</p>
             </div>
           </div>
-          
+
           <div className="lg:w-1/2">
-            <h2 className="text-4xl md:text-5xl font-serif text-text mb-6">A essência do <br/><span className="text-primary">microempreendedorismo</span></h2>
-            <div className="space-y-6 text-text-light text-lg leading-relaxed font-light">
-              <p>
-                O Alima Crochê nasceu de um profundo respeito pela tradição manual, transformando a paixão e a atenção aos detalhes em peças únicas.
-              </p>
-              <p>
-                Como um ateliê independente e sem endereço físico, minha vitrine é o mundo digital. É pelas redes sociais e por plataformas como esta que o meu trabalho encontra o caminho até você. Cada amigurumi, bolsa ou peça de decoração carrega horas de dedicação, e cada ponto é pensado com carinho.
-              </p>
-              <p>
-                Nossa missão é provar que o artesanato também abraça a inovação, simplificando o processo de encomenda para que o afeto do trabalho manual chegue até a sua casa de forma rápida e segura.
+            <h2 className="text-4xl md:text-5xl font-serif text-text mb-6 text-justify">
+              Quem sou?
+              <br />
+            </h2>
+            <div className="space-y-6 text-text-light text-lg leading-relaxed font-light mb-8">
+              <p className="text-justify">
+                Sou Amanda Lima, a criadora e responsável pelo ALima crochê,
+                artesã de Fortaleza, Ceará, mãe, e encontro no artesanato uma
+                forma de transformar sentimentos em algo concreto. Cada criação
+                é feita com carinho, paciência e intenção, para que chegue até
+                você carregando mais do que beleza: um pedacinho de afeto.
               </p>
             </div>
-            
+
+            <h2 className="text-4xl md:text-5xl font-serif text-text mb-6 text-justify">
+              Como iniciei minha trajetória dentro do universo do crochê?
+              <br />
+              <span className="text-primary text-justify text-[17px]">
+                Por trás de cada peça está uma história — e a minha começa com o
+                amor pelo fazer manual.
+              </span>
+            </h2>
+            <div className="space-y-6 text-text-light text-lg leading-relaxed font-light mb-8">
+              <p className="text-justify">
+                O crochê entrou na minha vida ainda na infância; Aprendi a como
+                realizar meus primeiros pontos e correntinhas com minha vó.
+                Minhas primeiras criações foram bonequinhas com cabeças de
+                porcelana, em garrafa pet, que eram vendidas pela minha mãe. E,
+                em 2018, foi quando meu mundo se cruzou com a técnica dos
+                Amigurumis, e desde o primeiro contato, foi amor à primeira
+                vista! Comecei com o curso das Três Amigas, da artesã MariaRê
+                (ateliemariare no Instagram), que foi o ponta pé para o início
+                das minhas vendas pois aqui que começou meu amor pelas
+                bonequinhas feitas em crochê. Ao decorrer do tempo, comecei a me
+                aventurar em mais modos de criar, como roupas, bolsas, chinelos
+                (que já havia criado e estilizado no passado), entre muitas
+                diversas encomendas.
+              </p>
+            </div>
+
+            <h2 className="text-4xl md:text-5xl font-serif text-text mb-6 text-justify">
+              O que eu gosto de produzir?
+              <br />
+            </h2>
+            <div className="space-y-6 text-text-light text-lg leading-relaxed font-light">
+              <p className="text-justify">
+                Sempre estou aberta a inovar e sempre entender quem encomenda
+                comigo, seja qual for a idéia e necessidade, estarei topando!
+                Porém, meu carinho em especial vai para as bonecas em geral, e
+                hoje em dia estou focada em santinhas, como Nossa Senhora de
+                Fátima e Nossa Senhora Aparecida.
+              </p>
+            </div>
+
             <div className="mt-10">
-              <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?ixlib=rb-4.0.3&auto=format&fit=crop&w=150&q=80" alt="Assinatura da Criadora" className="h-16 mix-blend-multiply opacity-70 filter grayscale" />
-              <p className="font-serif mt-2 text-primary">Fundadora e Artesã</p>
+              <p className="font-serif mt-2 text-primary">
+                <span className="text-black">Amanda Lima</span> - Fundadora e
+                Artesã
+              </p>
             </div>
           </div>
         </div>

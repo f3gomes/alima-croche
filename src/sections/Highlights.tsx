@@ -4,21 +4,21 @@ export default function Highlights() {
   const bestSellers = [
     {
       id: 1,
-      name: "Bolsa Boho Chic",
-      price: "R$ 180,00",
-      image: "https://images.unsplash.com/photo-1590736704728-f4730bb30770?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      name: "Angel",
+      price: "R$ 149,90",
+      image: "/src/assets/Angel - 149,90.jpg",
     },
     {
       id: 2,
       name: "Amigurumi Raposinha",
       price: "R$ 95,00",
-      image: "https://images.unsplash.com/photo-1588629737119-335e23635a70?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      image: "/src/assets/Branca de Neve - 289,90.jpg",
     },
     {
       id: 3,
       name: "Manta Conforto",
       price: "R$ 320,00",
-      image: "https://images.unsplash.com/photo-1584992236310-6edddc08acff?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+      image: "/src/assets/Nossa Senhora de Fátima - 189,90.jpg",
     }
   ];
 

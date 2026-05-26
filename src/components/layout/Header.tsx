@@ -26,7 +26,7 @@ export default function Header() {
 
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center space-x-8">
-          <a href="#historia" className="text-text hover:text-primary transition-colors text-sm font-medium">Nossa História</a>
+          <a href="#historia" className="text-text hover:text-primary transition-colors text-sm font-medium">História</a>
           <a href="#vitrine" className="text-text hover:text-primary transition-colors text-sm font-medium">Catálogo</a>
           <a href="#blog" className="text-text hover:text-primary transition-colors text-sm font-medium">Blog</a>
           <a 
@@ -50,7 +50,7 @@ export default function Header() {
       {/* Mobile Nav */}
       <div className={`md:hidden absolute top-full left-0 w-full bg-surface shadow-md transition-all duration-300 overflow-hidden ${menuOpen ? 'max-h-64 border-b border-surface/50' : 'max-h-0'}`}>
         <nav className="flex flex-col p-4 space-y-4">
-          <a href="#historia" onClick={() => setMenuOpen(false)} className="text-text font-medium px-2 py-1">Nossa História</a>
+          <a href="#historia" onClick={() => setMenuOpen(false)} className="text-text font-medium px-2 py-1">História</a>
           <a href="#vitrine" onClick={() => setMenuOpen(false)} className="text-text font-medium px-2 py-1">Catálogo</a>
           <a href="#blog" onClick={() => setMenuOpen(false)} className="text-text font-medium px-2 py-1">Blog</a>
         </nav>

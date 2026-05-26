@@ -6,19 +6,19 @@ export default function Highlights() {
       id: 1,
       name: "Angel",
       price: "R$ 149,90",
-      image: "/src/assets/Angel - 149,90.jpg",
+      image: "/assets/Angel - 149,90.jpg",
     },
     {
       id: 2,
       name: "Amigurumi Raposinha",
       price: "R$ 95,00",
-      image: "/src/assets/Branca de Neve - 289,90.jpg",
+      image: "/assets/Branca de Neve - 289,90.jpg",
     },
     {
       id: 3,
       name: "Manta Conforto",
       price: "R$ 320,00",
-      image: "/src/assets/Nossa Senhora de Fátima - 189,90.jpg",
+      image: "/assets/Nossa Senhora de Fátima - 189,90.jpg",
     }
   ];
 

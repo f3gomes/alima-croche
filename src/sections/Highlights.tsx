@@ -6,20 +6,20 @@ export default function Highlights() {
       id: 1,
       name: "Angel",
       price: "R$ 149,90",
-      image: "/public/assets/Angel_149_90.jpg",
+      image: "/assets/Angel_149_90.jpg",
       
     },
     {
       id: 2,
       name: "Raposinha",
       price: "R$ 179,90",
-      image: "/public/assets/Raposinha_179_90.jpg",
+      image: "/assets/Raposinha_179_90.jpg",
     },
     {
       id: 3,
       name: "Stitch",
       price: "R$ 149,90",
-      image: "/public/assets/Stitch_149_90.jpg",
+      image: "/assets/Stitch_149_90.jpg",
     }
   ];
 

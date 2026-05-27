@@ -6,7 +6,7 @@ export default function About() {
           <div className="lg:w-1/2 relative">
             <div className="absolute -inset-4 bg-surface rounded-3xl -z-10 rotate-3"></div>
             <img
-              src="/assets/Foto_da_Artesa.jpg"
+              src="/public/assets/Foto_da_Artesa.jpg"
               alt="Mãos trabalhando no crochê"
               className="rounded-2xl shadow-xl w-full object-cover h-280"
             />

@@ -6,19 +6,20 @@ export default function Highlights() {
       id: 1,
       name: "Angel",
       price: "R$ 149,90",
-      image: "/assets/Angel - 149,90.jpg",
+      image: "/public/assets/Angel_149_90.jpg",
+      
     },
     {
       id: 2,
-      name: "Amigurumi Raposinha",
-      price: "R$ 95,00",
-      image: "/assets/Branca de Neve - 289,90.jpg",
+      name: "Raposinha",
+      price: "R$ 179,90",
+      image: "/public/assets/Raposinha_179_90.jpg",
     },
     {
       id: 3,
-      name: "Manta Conforto",
-      price: "R$ 320,00",
-      image: "/assets/Nossa Senhora de Fátima - 189,90.jpg",
+      name: "Stitch",
+      price: "R$ 149,90",
+      image: "/public/assets/Stitch_149_90.jpg",
     }
   ];
 
